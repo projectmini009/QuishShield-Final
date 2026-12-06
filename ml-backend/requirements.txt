@@ -1,0 +1,15 @@
+﻿
+Flask==3.1.3
+flask-cors==6.0.5
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# QR code image processing
+opencv-python-headless==5.1.0.95
+
+# OCR and deep learning
+easyocr==1.7.2
+torch==2.15.0
+torchvision==0.29.2

@@ -1,0 +1,29 @@
+QUISHSHIELD MODEL COMPARISON
+============================
+
+Dataset: PhiUSIIL Phishing URL Dataset
+Features: 23 URL-only features
+Labels: 0 = Phishing, 1 = Legitimate
+
+VALIDATION RESULTS
+               Model  Accuracy  Precision   Recall  F1 Score  ROC AUC   PR AUC  Training Time (seconds)  Prediction Time (seconds)
+       Random Forest  0.995730   0.998697 0.991295  0.994982 0.997340 0.997878                 4.944355                   0.263121
+         Extra Trees  0.995645   0.998597 0.991196  0.994883 0.996521 0.997144                 4.276167                   0.272695
+HistGradientBoosting  0.995645   0.998897 0.990897  0.994881 0.997942 0.998322                 1.060284                   0.145529
+   Gradient Boosting  0.995603   0.999097 0.990599  0.994830 0.997950 0.998259                10.822639                   0.165439
+       Decision Tree  0.995454   0.998446 0.990897  0.994657 0.995714 0.996478                 0.473806                   0.068450
+ Logistic Regression  0.993563   0.999697 0.985227  0.992409 0.996736 0.997381                 0.602372                   0.081174
+          Linear SVM  0.993096   0.999899 0.983934  0.991852 0.996623 0.997311                 2.318290                   0.074466
+
+SELECTED MODEL
+Random Forest
+
+
+FINAL TEST METRICS
+
+accuracy: 0.995751
+precision: 0.998897
+recall: 0.991146
+f1: 0.995006
+roc_auc: 0.997096
+pr_auc: 0.997848

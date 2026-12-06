@@ -1,0 +1,65 @@
+# Python environments and caches (never commit; recreate with pip install -r requirements.txt)
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+.output/
+.wrangler/
+.vinxi/
+dist/
+
+# Secrets - keys are supplied via environment variables only
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Logs / editor / OS
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+# Large research datasets (retain locally; publish only after licence review)
+ml-backend/PhiUSIIL_Phishing_URL_Dataset.csv
+ml-backend/combined_group_split.csv
+ml-backend/combined_url_features.csv
+
+# Historical backups (retain locally)
+ml-backend/backup_before_model_integration/
+ml-backend/baseline_backup/
+ml-backend/app_before_*.py
+
+# Large intermediate research data
+ml-backend/research/url_features_extracted1.csv
+
+# Intermediate experimental outputs and diagnostic data
+ml-backend/research/risk_engine/model_refinement_experiments/
+ml-backend/research/risk_engine/validation_false_positive_results/
+ml-backend/training models/bias_investigation/
+ml-backend/training models/combined_group_experiment/
+ml-backend/training models/root_normalization_experiment/
+
+# Obsolete tests and internal cleanup inventory
+ml-backend/test_v2_before_ocr_refinement.py
+quishshield_cleanup_inventory.txt
+
+# Empty root-level lockfile (frontend has its own)
+/package-lock.json
+
+# Historical OCR implementation backup
+ml-backend/research/risk_engine/quishshield_ocr_context_before_refinement.py
+
+# Separate validation model artifact (production model is stored at ml-backend root)
+ml-backend/training models/experiment_results/selected_validation_model.joblib
+
+# Local backups and temporary test images
+*BACKUP*
+*.bak
+*.backup
+ml-backend/test_critical_candidate.png
+ml-backend/test_high_risk_candidate.png

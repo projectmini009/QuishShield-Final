@@ -1,0 +1,47 @@
+{
+    "selected_model": "Random Forest",
+    "selection_metric": "Validation F1 Score",
+    "tie_breaker": "Validation PR AUC",
+    "label_meanings": {
+        "0": "Phishing",
+        "1": "Legitimate"
+    },
+    "feature_count": 23,
+    "feature_names": [
+        "url_length",
+        "hostname_length",
+        "path_length",
+        "query_length",
+        "subdomain_count",
+        "is_https",
+        "is_ip_address",
+        "digit_count",
+        "digit_ratio",
+        "special_char_count",
+        "at_symbol_count",
+        "hyphen_count",
+        "dot_count",
+        "slash_count",
+        "question_mark_count",
+        "equals_count",
+        "ampersand_count",
+        "percent_encoding_count",
+        "has_punycode",
+        "has_suspicious_term",
+        "hostname_has_double_dot",
+        "hostname_has_hyphen",
+        "https_token_in_hostname"
+    ],
+    "training_rows": 141222,
+    "validation_rows": 47074,
+    "test_rows": 47074,
+    "random_state": 42,
+    "test_metrics": {
+        "accuracy": 0.995751370183116,
+        "precision": 0.998897132544616,
+        "recall": 0.9911460405889375,
+        "f1": 0.9950064915609708,
+        "roc_auc": 0.9970964204527262,
+        "pr_auc": 0.9978475977044016
+    }
+}
